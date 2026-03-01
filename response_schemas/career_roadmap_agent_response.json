@@ -1,0 +1,60 @@
+{
+  "agent_name": "Career Roadmap Agent",
+  "agent_id": "69a44049b9614ae78bc1b8e8",
+  "description": "Generates a personalized multi-phase career roadmap with milestones, timelines, recommended actions, and learning resources based on the user's current role, skills, and target position. Grounds recommendations in WTW technical career path data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "roadmap_title": "string",
+      "current_position": "string",
+      "target_position": "string",
+      "estimated_total_duration": "string",
+      "phases": [
+        {
+          "phase_number": "number",
+          "phase_title": "string",
+          "timeframe": "string",
+          "description": "string",
+          "milestones": [
+            "string"
+          ],
+          "actions": [
+            "string"
+          ],
+          "resources": [
+            "string"
+          ]
+        }
+      ],
+      "key_advice": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "roadmap_title": "sample string",
+      "current_position": "sample string",
+      "target_position": "sample string",
+      "estimated_total_duration": "sample string",
+      "phases": [
+        {
+          "phase_number": 0,
+          "phase_title": "sample string",
+          "timeframe": "sample string",
+          "description": "sample string",
+          "milestones": [
+            "sample string"
+          ],
+          "actions": [
+            "sample string"
+          ],
+          "resources": [
+            "sample string"
+          ]
+        }
+      ],
+      "key_advice": "sample string"
+    }
+  }
+}

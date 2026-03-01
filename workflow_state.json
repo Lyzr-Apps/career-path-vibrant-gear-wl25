@@ -1,0 +1,23 @@
+{
+  "agents": {
+    "career_roadmap": {
+      "agent_id": "69a44049b9614ae78bc1b8e8",
+      "name": "Career Roadmap Agent",
+      "has_kb": true
+    },
+    "skill_gap": {
+      "agent_id": "69a44049eac214a020661d17",
+      "name": "Skill Gap Agent",
+      "has_kb": true
+    },
+    "mock_interview": {
+      "agent_id": "69a4404adfefaf7e451d359d",
+      "name": "Mock Interview Agent",
+      "has_kb": false
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "69a4400ff572c99c0ffc03f1",
+    "name": "WTW Technical Career Path KB"
+  }
+}

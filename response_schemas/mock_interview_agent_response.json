@@ -1,0 +1,26 @@
+{
+  "agent_name": "Mock Interview Agent",
+  "agent_id": "69a4404adfefaf7e451d359d",
+  "description": "Conducts multi-turn mock interview sessions tailored to the user's target role, asks behavioral and technical questions, and generates structured feedback.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "message_type": "string",
+      "message": "string",
+      "question_number": "number",
+      "total_questions": "number",
+      "feedback": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "message_type": "sample string",
+      "message": "sample string",
+      "question_number": 0,
+      "total_questions": 0,
+      "feedback": "sample"
+    }
+  }
+}

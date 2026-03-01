@@ -1,0 +1,62 @@
+{
+  "agent_name": "Skill Gap Agent",
+  "agent_id": "69a44049eac214a020661d17",
+  "description": "Analyzes the user's current skill set against their target role requirements, identifies gaps, prioritizes them by importance, and recommends specific learning resources and certifications.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "analysis_title": "string",
+      "current_role": "string",
+      "target_role": "string",
+      "total_gaps": "number",
+      "high_priority_count": "number",
+      "medium_priority_count": "number",
+      "low_priority_count": "number",
+      "skill_gaps": [
+        {
+          "skill_name": "string",
+          "priority": "string",
+          "current_level": "string",
+          "required_level": "string",
+          "importance_reason": "string",
+          "resources": [
+            "string"
+          ]
+        }
+      ],
+      "existing_strengths": [
+        "string"
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "analysis_title": "sample string",
+      "current_role": "sample string",
+      "target_role": "sample string",
+      "total_gaps": 0,
+      "high_priority_count": 0,
+      "medium_priority_count": 0,
+      "low_priority_count": 0,
+      "skill_gaps": [
+        {
+          "skill_name": "sample string",
+          "priority": "sample string",
+          "current_level": "sample string",
+          "required_level": "sample string",
+          "importance_reason": "sample string",
+          "resources": [
+            "sample string"
+          ]
+        }
+      ],
+      "existing_strengths": [
+        "sample string"
+      ],
+      "summary": "sample string"
+    }
+  }
+}
